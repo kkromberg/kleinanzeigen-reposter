@@ -1,0 +1,23 @@
+# Settings for kleinanzeigen-reposter
+
+# How long an ad must exist (in days) before it is eligible for reposting.
+min_age_days: 7
+
+# Maximum ads to repost per run (kleinanzeigen rate-limits aggressive activity).
+max_per_run: 5
+
+# Seconds to wait between actions to look human.
+delay_between_actions: 3
+
+# If true, only print what would happen without deleting/recreating ads.
+dry_run: true
+
+# Run the browser in headless mode. Recommended: false on first run so you can solve captchas.
+headless: false
+
+# Persisted browser profile directory (keeps login + cookies between runs).
+user_data_dir: .browser-profile
+
+# Optional: only repost ads whose title contains one of these substrings (case-insensitive).
+# Leave empty to repost all eligible ads.
+title_filters: []
